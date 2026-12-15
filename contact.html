@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | AtelieR</title>
+  <meta name="description" content="Questions about an order, sizing or collabs? Get in touch with AtelieR.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announce" role="note">
+    <p>✦ Free shipping across the UAE on orders over AED 300 ✦ New drop is live ✦</p>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="AtelieR home">Atelie<span>R</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="concept.html">Concept</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-btn" href="shop.html#cart" aria-label="View cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12zM6 6L5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.6" fill="currentColor"/><circle cx="18" cy="20" r="1.6" fill="currentColor"/></svg>
+          <span id="cart-count" class="badge" aria-live="polite">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Say hello ✦</p>
+        <h1>Let's talk.</h1>
+        <p>Questions about an order, sizing, or a collab? Send us a message and we'll get back to you.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="container contact-grid">
+
+        <!-- FORM -->
+        <div class="form-card reveal">
+          <h2 id="form-title">Send a message</h2>
+
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="c-name">Your name</label>
+              <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="c-name-err">
+              <p class="field-error" id="c-name-err" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="c-email">Email</label>
+              <input id="c-email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="c-email-err">
+              <p class="field-error" id="c-email-err" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="c-topic">What's it about?</label>
+              <select id="c-topic" name="topic" required aria-describedby="c-topic-err">
+                <option value="">Choose a topic…</option>
+                <option>Order or shipping</option>
+                <option>Sizing and fit</option>
+                <option>Returns</option>
+                <option>Collab or press</option>
+                <option>Something else</option>
+              </select>
+              <p class="field-error" id="c-topic-err" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" rows="6" maxlength="1000" required aria-describedby="c-message-err c-count"></textarea>
+              <p class="field-meta"><span class="field-error" id="c-message-err" role="alert"></span><span id="c-count">0 / 1000</span></p>
+            </div>
+
+            <!-- spam trap: real people never see or fill this -->
+            <div class="hp" aria-hidden="true">
+              <label for="c-website">Leave this empty</label>
+              <input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn" type="submit">Send message</button>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" tabindex="-1" hidden>
+            <div class="success-icon" aria-hidden="true">✦</div>
+            <h3>Message sent!</h3>
+            <p>Thanks <span id="success-name"></span>, we'll reply within a couple of days. <em>(Demo: no message was actually sent.)</em></p>
+            <button class="btn btn-ghost" type="button" id="send-another">Send another</button>
+          </div>
+        </div>
+
+        <!-- INFO -->
+        <aside class="contact-info reveal" aria-label="Other ways to reach us">
+          <h2>Other ways to reach us</h2>
+          <ul class="info-list">
+            <!-- EDIT: replace with your real details -->
+            <li><span class="info-icon" aria-hidden="true">✉</span><div><strong>Email</strong><br><a href="mailto:info@atelier.com">info@atelieR.com</a></div></li>
+            <li><span class="info-icon" aria-hidden="true">✦</span><div><strong>Instagram</strong><br><a href="#" rel="noopener">@atelieR</a></div></li>
+            <li><span class="info-icon" aria-hidden="true">❀</span><div><strong>TikTok</strong><br><a href="#" rel="noopener">@atelieR</a></div></li>
+            <li><span class="info-icon" aria-hidden="true">♡</span><div><strong>Based in</strong><br>United Arab Emirates</div></li>
+          </ul>
+
+          <h2 class="faq-title">Quick answers</h2>
+          <!-- EDIT: change these to your real policies -->
+          <details class="faq">
+            <summary>How much is shipping?</summary>
+            <p>Free across the UAE on orders over AED 300. Smaller orders are AED 25.</p>
+          </details>
+          <details class="faq">
+            <summary>Can I return an item?</summary>
+            <p>All items can be returned within 30 days of purchase, provided they are in their original condition and packaging.</p>
+          </details>
+          <details class="faq">
+            <summary>How do I find my size?</summary>
+            <p>Y2K items often run small and low on the waist. We recommend checking our size guide for the most accurate fit.</p>
+          </details>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="AtelieR home">Atelie<span>R</span></a>
+        <p class="muted">Y2K-inspired fashion from the UAE.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="concept.html">Concept</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <h3>Follow</h3>
+        <a href="#" rel="noopener">Instagram</a>
+        <a href="#" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 AtelieR (demo project). Not a real shop.</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
