@@ -4,7 +4,7 @@ A multi-page, fully responsive **Y2K-inspired fashion e-commerce front end** bui
 
 > This is a portfolio project. Checkout, the contact form and the newsletter are front-end demos: no orders are placed and no emails are sent.
 
-Link:
+Link: https://rochb005.github.io/AtelieR/
 
 ## Pages
 | Page | What's on it |
